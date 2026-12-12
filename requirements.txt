@@ -1,0 +1,5 @@
+numpy==2.5.1
+faiss-cpu==1.16.1
+cryptography==46.0.7
+scipy==1.18.1
+scikit-learn==1.9.1
